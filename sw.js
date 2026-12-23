@@ -2,7 +2,7 @@
 // Fichier produit par generer.py : ne pas le modifier à la main.
 
 const PREFIXE = 'bibliotheque-publique-';
-const VERSION = '9d32a5e7';
+const VERSION = '4c286155';
 const ATTENTE = 3000; // ms avant d'afficher la version enregistrée si le réseau est lent
 const FICHIERS = [
   "./",
@@ -16,6 +16,18 @@ const FICHIERS = [
   "lexique-hegemonikon.html",
   "lexique-prosoche.html",
   "manifest.json",
+  "marc-aurele-pensees-pierron-1843-livre-01.html",
+  "marc-aurele-pensees-pierron-1843-livre-02.html",
+  "marc-aurele-pensees-pierron-1843-livre-03.html",
+  "marc-aurele-pensees-pierron-1843-livre-04.html",
+  "marc-aurele-pensees-pierron-1843-livre-05.html",
+  "marc-aurele-pensees-pierron-1843-livre-06.html",
+  "marc-aurele-pensees-pierron-1843-livre-07.html",
+  "marc-aurele-pensees-pierron-1843-livre-08.html",
+  "marc-aurele-pensees-pierron-1843-livre-09.html",
+  "marc-aurele-pensees-pierron-1843-livre-10.html",
+  "marc-aurele-pensees-pierron-1843-livre-11.html",
+  "marc-aurele-pensees-pierron-1843-livre-12.html",
   "marc-aurele-pensees-pierron-1843.html",
   "polices/cinzel-600.woff2",
   "polices/crimson-400-italic.woff2",
