@@ -1,4 +1,14 @@
-3165a86a213947e8     3370  diogene-laerce-vies-zevort-1847.html
+b98fa18cde379448     5436  diogene-laerce-vies-zevort-1847-ariston.html
+556d970286b311a9    21438  diogene-laerce-vies-zevort-1847-chrysippe.html
+eaeeb7a97757a660    10609  diogene-laerce-vies-zevort-1847-cleanthe.html
+a7d4c582d351c66f     3138  diogene-laerce-vies-zevort-1847-denys.html
+f31f1a1d29cea53a     3417  diogene-laerce-vies-zevort-1847-herillus.html
+7ce4cfd2da4243db     3794  diogene-laerce-vies-zevort-1847-spherus.html
+1e82ba9ba5823c0d    38887  diogene-laerce-vies-zevort-1847-zenon-logique.html
+8930d75c498fe9e2    42199  diogene-laerce-vies-zevort-1847-zenon-morale.html
+b255fe39362605e9    27235  diogene-laerce-vies-zevort-1847-zenon-physique.html
+7ab8639e5481f2ae    34416  diogene-laerce-vies-zevort-1847-zenon-vie.html
+621ca96acbb5bda5     6850  diogene-laerce-vies-zevort-1847.html
 53e586d3444c29de     8634  epictete-entretiens-courdaveaux-1862-1-01.html
 b89968e43ce8a8dd     9701  epictete-entretiens-courdaveaux-1862-1-02.html
 6ae36cdd273b6928     3546  epictete-entretiens-courdaveaux-1862-1-03.html
@@ -250,5 +260,5 @@ f42b04f6bc29a1fc    15199  seneque-lettres-baillard-1861-lettre-121.html
 50506c7df9b39bbd    11360  seneque-lettres-baillard-1861-lettre-123.html
 c288d6dec0bb9f5a    13629  seneque-lettres-baillard-1861-lettre-124.html
 e7148c59322e0228    25077  seneque-lettres-baillard-1861.html
-54e76f0d6be857d4     4406  style.css
-8817549eb7eaa0d6    16898  sw.js
+dea65f27b6f11377     4562  style.css
+1e56f2001a1f1c27    17420  sw.js

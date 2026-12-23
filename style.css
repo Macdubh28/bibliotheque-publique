@@ -51,3 +51,5 @@ footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--trait)}
 .sommaire b{flex:0 0 3.4rem}.sommaire span{color:var(--texte)}
 .vers{margin-left:1.6rem;font-style:italic}.vers em,.vers .pg{font-style:normal}
 .lettres b{flex-basis:5.4rem}
+.cite{margin-left:1.3rem}.centre{text-align:center;font-size:1.02rem}
+.decoupage b{flex-basis:2.6rem}.decoupage small{color:var(--doux);white-space:nowrap}

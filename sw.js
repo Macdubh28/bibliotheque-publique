@@ -2,10 +2,20 @@
 // Fichier produit par generer.py : ne pas le modifier à la main.
 
 const PREFIXE = 'bibliotheque-publique-';
-const VERSION = '93747566';
+const VERSION = '2872efd0';
 const ATTENTE = 3000; // ms avant d'afficher la version enregistrée si le réseau est lent
 const FICHIERS = [
   "./",
+  "diogene-laerce-vies-zevort-1847-ariston.html",
+  "diogene-laerce-vies-zevort-1847-chrysippe.html",
+  "diogene-laerce-vies-zevort-1847-cleanthe.html",
+  "diogene-laerce-vies-zevort-1847-denys.html",
+  "diogene-laerce-vies-zevort-1847-herillus.html",
+  "diogene-laerce-vies-zevort-1847-spherus.html",
+  "diogene-laerce-vies-zevort-1847-zenon-logique.html",
+  "diogene-laerce-vies-zevort-1847-zenon-morale.html",
+  "diogene-laerce-vies-zevort-1847-zenon-physique.html",
+  "diogene-laerce-vies-zevort-1847-zenon-vie.html",
   "diogene-laerce-vies-zevort-1847.html",
   "epictete-entretiens-courdaveaux-1862-1-01.html",
   "epictete-entretiens-courdaveaux-1862-1-02.html",
