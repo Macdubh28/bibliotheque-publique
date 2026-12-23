@@ -1,6 +1,7 @@
 3165a86a213947e8     3370  diogene-laerce-vies-zevort-1847.html
 3bfc30d4d424644d     2463  epictete-entretiens-courdaveaux-1862.html
-0ebe1145e60e4b19     2814  epictete-manuel-guyau-1875.html
+2e0ce959b4e8d4f9    57553  epictete-manuel-guyau-1875-texte.html
+d8814140072c6e40     3292  epictete-manuel-guyau-1875.html
 0fbe93ef2b5da6c6     6340  icones/icone-180.png
 07bd0443628dba38     6896  icones/icone-192.png
 87cc931a8e7ce4d6    22078  icones/icone-512.png
@@ -29,5 +30,5 @@ e2ca4f57a77f4db7    26012  polices/crimson-600-normal.woff2
 08fe7428844a6dc8     6464  polices/garamond-grec-etendu.woff2
 cf3c11d71feff9a8    10752  polices/garamond-grec.woff2
 4739e08133d9b8ac     3417  seneque-lettres-baillard-1861.html
-7e073d694941eeed     3927  style.css
-68fed3733b153c0d     5537  sw.js
+5a2989b619e5fffa     4295  style.css
+3ab89df7ac1aac8d     5580  sw.js

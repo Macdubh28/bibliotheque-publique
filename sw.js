@@ -2,12 +2,13 @@
 // Fichier produit par generer.py : ne pas le modifier à la main.
 
 const PREFIXE = 'bibliotheque-publique-';
-const VERSION = '4c286155';
+const VERSION = '1cdeb752';
 const ATTENTE = 3000; // ms avant d'afficher la version enregistrée si le réseau est lent
 const FICHIERS = [
   "./",
   "diogene-laerce-vies-zevort-1847.html",
   "epictete-entretiens-courdaveaux-1862.html",
+  "epictete-manuel-guyau-1875-texte.html",
   "epictete-manuel-guyau-1875.html",
   "icones/icone-180.png",
   "icones/icone-192.png",
