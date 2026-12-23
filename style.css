@@ -49,3 +49,5 @@ footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--trait)}
 .texte b,.sommaire b{font-weight:600}
 .sommaire a{display:flex;gap:.9rem;padding:.6rem 0;font-size:.95rem;line-height:1.4;letter-spacing:.04em;text-decoration:none}
 .sommaire b{flex:0 0 3.4rem}.sommaire span{color:var(--texte)}
+.vers{margin-left:1.6rem;font-style:italic}.vers em,.vers .pg{font-style:normal}
+.lettres b{flex-basis:5.4rem}
